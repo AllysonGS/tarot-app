@@ -1,0 +1,29 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #fdf6e3;
+    color: #333;
+}
+
+.app-container {
+    text-align: center;
+    padding: 30px;
+    background: #fff3e0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 20px;
+    background: #f7b733;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
